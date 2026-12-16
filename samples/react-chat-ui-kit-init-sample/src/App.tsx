@@ -13,8 +13,8 @@ import './App.css';
 function App() {
 
   const currentUser: LoginData = {
-    login: 'artimed',
-    password: 'quickblox',
+    login: 'YOUR_USER_B_LOGIN',
+    password: 'YOUR_PASSWORD',
   };
 
   const qbUIKitContext: QBDataContextType = useQbUIKitDataContext();

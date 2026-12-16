@@ -14,8 +14,8 @@ import './App.css';
 function App() {
 
   const currentUser: LoginData = {
-    login: 'kolart',
-    password: 'quickblox',
+    login: 'YOUR_USER_LOGIN',
+    password: 'YOUR_PASSWORD',
   };
 
   const qbUIKitContext: QBDataContextType = useQbUIKitDataContext();
@@ -38,7 +38,7 @@ function App() {
 
 
         const userRequiredParams = {
-            'login': 'artimed',
+            'login': 'YOUR_USER_B_LOGIN',
             'password': 'quickblox'
         };
 
